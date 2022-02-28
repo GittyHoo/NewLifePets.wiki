@@ -1,4 +1,4 @@
-* Start-up
+
 * Brainstorming
 * Concept & Feature
 * Job Stories
