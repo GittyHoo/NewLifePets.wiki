@@ -1,0 +1,3 @@
+# Swiping feature - research
+
+Before I could even think about building the swiping feature, I first had to do some research as to HOW to build a swiping feature. I looked up a few youtube tutorials that could help me with this task, and after looking at a few of those, I stumbled upon the following one: [https://www.youtube.com/watch?v=9yLxmbICrTM](https://www.youtube.com/watch?v=9yLxmbICrTM). The guy in this video explained his steps in a very clear way. I did, however, see that the guy used a lot of div’s. This is something I’d to avoid while building my own code. 
