@@ -1,4 +1,3 @@
-* [Start-up](https://github.com/GittyHoo/NewLifePets/wiki/Start-up)
 * [Brainstorming](https://github.com/GittyHoo/NewLifePets/wiki/Brainstorming)
 * [Concept & Feature](https://github.com/GittyHoo/NewLifePets/wiki/Concept)
 * [Job stories](https://github.com/GittyHoo/NewLifePets/wiki/Jobstories)
