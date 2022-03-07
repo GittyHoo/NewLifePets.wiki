@@ -7,3 +7,7 @@ Besides the swiping feature I also thought about the log-in feature, but I felt 
 **Brainstorm sessions on paper:**
 
 //photo here//
+
+# The second brainstorm session - How are we going to make the swiping feature?
+
+//
