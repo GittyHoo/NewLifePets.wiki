@@ -3,5 +3,4 @@
 * [Job stories](https://github.com/GittyHoo/NewLifePets/wiki/Jobstories)
 * [Research](https://github.com/GittyHoo/NewLifePets/wiki/Research)
 
-* [Interface](https://github.com/GittyHoo/NewLifePets/wiki/Interface)
-* [Code](https://github.com/GittyHoo/NewLifePets/wiki/Code)
+* [Code](https://github.com/GittyHoo/NewLifePets/wiki/Interface)
